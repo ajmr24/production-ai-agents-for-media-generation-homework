@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": 460.306,
+  "ready_wait_s": 38.831,
+  "load_s": 0.0,
+  "latency_s": [
+    4.9961,
+    1.4034,
+    1.265,
+    1.3779,
+    1.3806,
+    1.2796,
+    1.3766,
+    1.3804,
+    1.3493,
+    1.2644
+  ],
+  "billable_s": null,
+  "billing_basis": "projection",
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "idea": "Preschool feelings cards: one original class cat showing ten emotions",
+    "prompts": [
+      "children's picture book illustration, simple shapes, thick soft outlines, flat bright colors, plain cream background, full body, centered, no text, no letters: a small round ginger tabby kitten with big green eyes, a white chest and a red knitted scarf feeling happy, smiling wide with both arms up in the air",
+      "children's picture book illustration, simple shapes, thick soft outlines, flat bright colors, plain cream background, full body, centered, no text, no letters: a small round ginger tabby kitten with big green eyes, a white chest and a red knitted scarf feeling sad, sitting with drooping ears, head down, one tear on its cheek",
+      "children's picture book illustration, simple shapes, thick soft outlines, flat bright colors, plain cream background, full body, centered, no text, no letters: a small round ginger tabby kitten with big green eyes, a white chest and a red knitted scarf feeling angry, frowning with red cheeks, paws clenched, stomping one foot",
+      "children's picture book illustration, simple shapes, thick soft outlines, flat bright colors, plain cream background, full body, centered, no text, no letters: a small round ginger tabby kitten with big green eyes, a white chest and a red knitted scarf feeling scared, wide eyes, ears flat, hiding half under a blanket",
+      "children's picture book illustration, simple shapes, thick soft outlines, flat bright colors, plain cream background, full body, centered, no text, no letters: a small round ginger tabby kitten with big green eyes, a white chest and a red knitted scarf feeling surprised, mouth open in a round O, eyebrows up, paws on its cheeks",
+      "children's picture book illustration, simple shapes, thick soft outlines, flat bright colors, plain cream background, full body, centered, no text, no letters: a small round ginger tabby kitten with big green eyes, a white chest and a red knitted scarf feeling calm, eyes closed, sitting cross-legged, taking a slow deep breath",
+      "children's picture book illustration, simple shapes, thick soft outlines, flat bright colors, plain cream background, full body, centered, no text, no letters: a small round ginger tabby kitten with big green eyes, a white chest and a red knitted scarf feeling proud, chest puffed out, holding up a colorful painting it made",
+      "children's picture book illustration, simple shapes, thick soft outlines, flat bright colors, plain cream background, full body, centered, no text, no letters: a small round ginger tabby kitten with big green eyes, a white chest and a red knitted scarf feeling shy, peeking out from behind a door with a small smile, looking down",
+      "children's picture book illustration, simple shapes, thick soft outlines, flat bright colors, plain cream background, full body, centered, no text, no letters: a small round ginger tabby kitten with big green eyes, a white chest and a red knitted scarf feeling frustrated, scrunched-up face next to a tower of wooden blocks that fell over",
+      "children's picture book illustration, simple shapes, thick soft outlines, flat bright colors, plain cream background, full body, centered, no text, no letters: a small round ginger tabby kitten with big green eyes, a white chest and a red knitted scarf feeling excited, bouncing on its toes with sparkly eyes, clapping its paws"
+    ],
+    "seed": 7,
+    "params": {
+      "width": 512,
+      "height": 512,
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "negative_prompt": ""
+    }
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null,
+    "gpu": "H100"
+  },
+  "assets": [
+    {
+      "file": "asset-000.png",
+      "bytes": 106314,
+      "sha256": "1c8bee82351c64f46eae2143e6fdbbb01986322cbb80f8f9800f43231e85ed3a"
+    },
+    {
+      "file": "asset-001.png",
+      "bytes": 206182,
+      "sha256": "69029db5764ea745823a2ffe983a42be21566869ffbc84820cbcd2b8ab5a2b12"
+    },
+    {
+      "file": "asset-002.png",
+      "bytes": 138293,
+      "sha256": "721027aef66ad22a536ff9b80860be55f2c9b9317fc3cc7ee4c50abaacaa2c6d"
+    },
+    {
+      "file": "asset-003.png",
+      "bytes": 195978,
+      "sha256": "e88e36ef1b19f50053fec3e52b03ffeed210ef8b6f5db48331e7a9ab5a1ea01d"
+    },
+    {
+      "file": "asset-004.png",
+      "bytes": 201561,
+      "sha256": "a3b67f1bac46a557af14eb0857a6044495823420c3f64e435e349d57a220602e"
+    },
+    {
+      "file": "asset-005.png",
+      "bytes": 122006,
+      "sha256": "24ac9b5a9cd79c97efb0abba65d89cb483877a6fe2a70aa89d73cccf7f4a7a10"
+    },
+    {
+      "file": "asset-006.png",
+      "bytes": 166128,
+      "sha256": "306848036008344e3836a4911f113753aa33738967eac438db60244f99959f65"
+    },
+    {
+      "file": "asset-007.png",
+      "bytes": 231197,
+      "sha256": "31445fd72837b47ab922b000e51a624575244cc4d7257763d46ffce1c0143022"
+    },
+    {
+      "file": "asset-008.png",
+      "bytes": 144982,
+      "sha256": "92716f38f41e218813cf4c49500d2ef720b09d2cc0b57ff548316203a64e019a"
+    },
+    {
+      "file": "asset-009.png",
+      "bytes": 129558,
+      "sha256": "8f38470436276d4da0f0e8bdb5b6d30ffe0dd7e7445cd378d6e03cee667f4776"
+    }
+  ],
+  "status": "completed",
+  "started_at": "2026-12-07T20:12:01.474619+00:00",
+  "ready_at": "2026-12-07T20:12:40.305738+00:00",
+  "finished_at": "2026-12-07T20:12:57.397976+00:00",
+  "price_per_hour": 1.26,
+  "billing": "preemptible"
+}
